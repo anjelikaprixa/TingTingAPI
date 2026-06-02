@@ -10,3 +10,4 @@ API
    phone-numbers
    campaign
    otp
+   survey-template
