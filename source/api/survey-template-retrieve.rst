@@ -1,3 +1,5 @@
+:orphan:
+
 Retrieve Survey Template
 ========================
 

@@ -9,10 +9,6 @@ Update Survey Template
 
 Partially updates a survey template. Only provided fields are changed. Supports both ``multipart/form-data`` and ``application/json``.
 
-.. note::
-
-    ``PUT`` is not supported. Only ``PATCH`` is available.
-
 Replace ``<id>`` with the template ID.
 
 Scenario A — Update name only
