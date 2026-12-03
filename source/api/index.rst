@@ -9,5 +9,6 @@ API
    dashboard
    phone-numbers
    campaign
+   languagify
    otp
    survey-template
